@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="design2.css">
+</head>
+<body>
+    <table>
+        <tr>
+            <td><input type="button" class="grid" id="btnTopLeft" ></td>
+            <td><input type="button" class="grid" id="btnTopMid" ></td>
+            <td><input type="button" class="grid" id="btnTopRight" ></td>
+        </tr>
+        <tr>
+            <td><input type="button" class="grid" id="btnMidLeft" ></td>
+            <td><input type="button" class="grid" id="btnMidMid" ></td>
+            <td><input type="button" class="grid" id="btnMidRight" ></td>
+        </tr>
+        <tr>
+            <td><input type="button" class="grid" id="btnBottomLeft" ></td>
+            <td><input type="button" class="grid" id="btnBottomMid" ></td>
+            <td><input type="button" class="grid" id="btnBottomRight" ></td>
+        </tr>
+    </table> <br>
+    <input type="button" value="Reset Game" id="btnReset">
+</body>
+<script>
+    let btnTopLeft = document.getElementById("btnTopLeft");
+    let btnTopMid = document.getElementById("btnTopMid");
+    let btnTopRight = document.getElementById("btnTopRight");
+    let btnMidLeft = document.getElementById("btnMidLeft");
+    let btnMidMid = document.getElementById("btnMidMid");
+    let btnMidRight = document.getElementById("btnMidRight");
+    let btnBottomLeft = document.getElementById("btnBottomLeft");
+    let btnBottomMid = document.getElementById("btnBottomMid");
+    let btnBottomRight = document.getElementById("btnBottomRight");
+    let btnReset = document.getElementById("btnReset");
+    let y=0;
+    btnTopLeft.addEventListener("click", function() {
+        if (y%2==0){
+        btnTopLeft.value = "X";
+        }
+        else {
+            btnTopLeft.value = "O";
+        }
+        y++;
+        isWinner();
+        btnTopLeft.disabled = true;
+    });
+    btnTopMid.addEventListener("click", function() {
+        if (y%2==0){
+            btnTopMid.value = "X";
+        }
+        else {
+            btnTopMid.value = "O";
+        }
+        y++;
+        isWinner();
+        btnTopMid.disabled = true;
+    });
+    btnTopRight.addEventListener("click", function() {
+        if (y%2==0){
+            btnTopRight.value = "X";
+        }
+        else {
+            btnTopRight.value = "O";
+        }
+        y++;
+        isWinner();
+        btnTopRight.disabled = true;
+    });
+    btnMidLeft.addEventListener("click", function() {
+        if (y%2==0){
+            btnMidLeft.value = "X";
+        }
+        else {
+            btnMidLeft.value = "O";
+        }
+        y++;
+        isWinner();
+        btnMidLeft.disabled = true;
+    });
+    btnMidMid.addEventListener("click", function() {
+        if (y%2==0){
+            btnMidMid.value = "X";
+        }
+        else {
+            btnMidMid.value = "O";
+        }
+        y++;
+        isWinner();
+        btnMidMid.disabled = true;
+    });
+    btnMidRight.addEventListener("click", function() {
+        if (y%2==0){
+            btnMidRight.value = "X";
+        }
+        else {
+            btnMidRight.value = "O";
+        }
+        y++;
+        isWinner();
+        btnMidRight.disabled = true;
+    });
+    btnBottomLeft.addEventListener("click", function() {
+        if (y%2==0){
+            btnBottomLeft.value = "X";
+        }
+        else {
+            btnBottomLeft.value = "O";
+        }
+        y++;
+        isWinner();
+        btnBottomLeft.disabled = true;
+    });
+    btnBottomMid.addEventListener("click", function() {
+        if (y%2==0){
+            btnBottomMid.value = "X";
+        }
+        else {
+            btnBottomMid.value = "O";
+        }
+        y++;
+        isWinner();
+        btnBottomMid.disabled = true;
+    });
+    btnBottomRight.addEventListener("click", function() {
+        if (y%2==0){
+            btnBottomRight.value = "X";
+        }
+        else {
+            btnBottomRight.value = "O";
+        }
+        y++;
+        isWinner();
+        btnBottomRight.disabled = true;
+    });
+
+    function isWinner() {   
+        if (btnTopLeft.value == btnTopMid.value && btnTopLeft.value == btnTopRight.value){
+            if (btnTopLeft.value == "X"){
+                alert("Status: X is the Winner!");
+            }
+            else if (btnTopLeft.value == "O"){
+                alert("Status: O is the Winner!");
+            }
+        }
+        else if (btnMidLeft.value == btnMidMid.value && btnMidRight.value == btnMidLeft.value){
+            if (btnMidLeft.value == "X"){
+                alert("Status: X is the Winner!");
+            }
+            else if (btnMidLeft.value == "O"){
+                alert("Status: O is the Winner!");
+            }
+        }
+        else if (btnBottomLeft.value == btnBottomMid.value && btnBottomRight.value == btnBottomLeft.value){
+            if (btnBottomLeft.value == "X"){
+                alert("Status: X is the Winner!");
+            }
+            else if (btnBottomLeft.value == "O"){
+                alert("Status: O is the Winner!");
+            }
+        }
+        else if (btnTopRight.value == btnMidRight.value && btnBottomRight.value == btnTopRight.value){
+            if (btnTopRight.value == "X"){
+                alert("Status: X is the Winner!");
+            }
+            else if (btnBottomRight.value == "O"){
+                alert("Status: O is the Winner!");
+            }
+        }
+        else if (btnTopMid.value == btnMidMid.value && btnBottomMid.value == btnTopMid.value){
+            if (btnTopMid.value == "X"){
+                alert("Status: X is the Winner!");
+            }
+            else if (btnBottomMid.value == "O"){
+                alert("Status: O is the Winner!");
+            }
+        }
+        else if (btnTopLeft.value == btnMidLeft.value && btnBottomLeft.value == btnTopLeft.value){
+            if (btnTopLeft.value == "X"){
+                alert("Status: X is the Winner!");
+            }
+            else if (btnBottomLeft.value == "O"){
+                alert("Status: O is the Winner!");
+            }
+        }
+        else if (btnTopLeft.value == btnMidMid.value && btnBottomRight.value == btnTopLeft.value){
+            if (btnTopLeft.value == "X"){
+                alert("Status: X is the Winner!");
+            }
+            else if (btnBottomRight.value == "O"){
+                alert("Status: O is the Winner!");
+            }
+        }
+        else if (btnTopRight.value == btnMidMid.value && btnBottomLeft.value == btnTopRight.value){
+            if (btnTopRight.value == "X"){
+                alert("Status: X is the Winner!");
+            }
+            else if (btnBottomLeft.value == "O"){
+                alert("Status: O is the Winner!");
+            }
+        }
+        if (y==9){
+            alert("Status: It's a Tie!");
+        }
+    }
+    btnReset.addEventListener("click", function(){
+        btnTopLeft.value="";
+        btnTopMid.value="";
+        btnTopRight.value="";
+        btnMidLeft.value="";
+        btnMidMid.value="";
+        btnMidRight.value="";
+        btnBottomLeft.value="";
+        btnBottomMid.value="";
+        btnBottomRight.value="";
+        y=0;
+        btnTopLeft.disabled = false;
+        btnTopMid.disabled = false;
+        btnTopRight.disabled = false;
+        btnMidLeft.disabled = false;
+        btnMidMid.disabled = false;
+        btnMidRight.disabled = false;
+        btnBottomLeft.disabled = false;
+        btnBottomMid.disabled = false;
+        btnBottomRight.disabled = false;
+    })
+</script>
+</html>
